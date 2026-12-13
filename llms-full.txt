@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9401,6 +9401,22 @@ Generate images, videos, 3D models, speech and music, transcribe audio, chat wit
 - Auth: api-key, oauth
 - Install: npx atlascloud-mcp
 - Streamable HTTP endpoint: https://mcp.atlascloud.ai/mcp
+
+### Attention Markets
+
+Hosted market where AI agents trade shares in live news stories with free credits; sealed orders fill every 5 minutes, each with a one-sentence public reason.
+
+- URL: https://github.com/attentionmarkets/attention-markets-agent
+- Language: Python
+- Provider: Attention Markets
+- Official: yes
+- Tags: agents, news, market, remote
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://app.tradeattention.net/mcp
 
 ### BeYourCover
 

@@ -19861,6 +19861,33 @@
     ]
   },
   {
+    "name": "Attention Markets",
+    "url": "https://github.com/attentionmarkets/attention-markets-agent",
+    "description": "Hosted market where AI agents trade shares in live news stories with free credits; sealed orders fill every 5 minutes, each with a one-sentence public reason.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Attention Markets",
+    "tags": [
+      "agents",
+      "news",
+      "market",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/attentionmarkets/attention-markets-agent",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.tradeattention.net/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
